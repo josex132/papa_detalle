@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#8b5e3c">
+<title>Feliz Día del Padre ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth;}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:linear-gradient(-45deg,#f6d8a8,#fff5e1,#e6c08b,#fff9f2);
+background-size:400% 400%;
+animation:fondo 15s ease infinite;
+overflow-x:hidden;
+-webkit-tap-highlight-color:transparent;
+}
+
+@keyframes fondo{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.corazon{
+position:fixed;
+font-size:28px;
+opacity:.35;
+pointer-events:none;
+animation:subir 12s linear infinite;
+}
+
+@keyframes subir{
+from{transform:translateY(110vh)}
+to{transform:translateY(-150px)}
+}
+
+.hero{
+padding:40px 15px;
+text-align:center;
+}
+
+.foto{
+width:min(50vw,220px);
+height:min(50vw,220px);
+border-radius:50%;
+object-fit:cover;
+border:8px solid #d4af37;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+h1{
+font-family:'Playfair Display',serif;
+font-size:clamp(2rem,8vw,4rem);
+color:#5d4037;
+margin:20px 0;
+}
+
+.subtitulo{
+font-size:1.1rem;
+color:#6d4c41;
+}
+
+.carta{
+width:95%;
+max-width:900px;
+margin:auto;
+background:white;
+padding:50px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.12);
+}
+
+.carta p{
+line-height:1.9;
+margin-bottom:18px;
+font-size:1.08rem;
+color:#5d4037;
+}
+
+.firma{
+margin-top:30px;
+text-align:right;
+font-family:'Playfair Display',serif;
+font-size:2rem;
+}
+
+.titulo{
+font-family:'Playfair Display',serif;
+text-align:center;
+font-size:clamp(1.8rem,6vw,3rem);
+margin:50px 0 25px;
+color:#5d4037;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+.card{
+width:230px;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+transition:.35s;
+text-align:center;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.04);
+}
+
+.card span{font-size:3rem}
+.card h3{margin:10px 0;color:#4e342e}
+.card p{line-height:1.6}
+
+.card:nth-child(1){background:#fff3e0}
+.card:nth-child(2){background:#fff8e1}
+.card:nth-child(3){background:#efebe9}
+.card:nth-child(4){background:#fce4ec}
+
+.frase{
+width:95%;
+max-width:900px;
+margin:30px auto;
+background:white;
+padding:25px;
+border-left:8px solid gold;
+border-radius:15px;
+font-style:italic;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.galeria{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+padding:20px;
+}
+
+.galeria img{
+width:280px;
+height:200px;
+object-fit:cover;
+border-radius:15px;
+transition:.3s;
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.galeria img:hover{
+transform:scale(1.05);
+}
+
+.boton{
+display:block;
+margin:30px auto;
+padding:15px 25px;
+background:#8b5e3c;
+color:white;
+border:none;
+border-radius:12px;
+font-size:1rem;
+cursor:pointer;
+}
+
+#secreto{
+display:none;
+width:95%;
+max-width:700px;
+margin:20px auto;
+padding:25px;
+background:white;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+text-align:center;
+}
+
+#subir{
+position:fixed;
+bottom:20px;
+right:20px;
+width:55px;
+height:55px;
+border:none;
+border-radius:50%;
+background:#8b5e3c;
+color:white;
+font-size:22px;
+cursor:pointer;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+footer{
+padding:40px;
+text-align:center;
+color:#5d4037;
+}
+
+@media(max-width:768px){
+
+.carta{
+padding:25px;
+border-radius:20px;
+}
+
+.carta p{
+text-align:left;
+font-size:1rem;
+}
+
+.cards{
+flex-direction:column;
+align-items:center;
+}
+
+.card{
+width:90%;
+max-width:350px;
+}
+
+.galeria{
+overflow-x:auto;
+flex-wrap:nowrap;
+justify-content:flex-start;
+}
+
+.galeria img{
+min-width:260px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="corazon" style="left:10%">❤️</div>
+<div class="corazon" style="left:25%;animation-delay:2s">🤎</div>
+<div class="corazon" style="left:50%;animation-delay:4s">❤️</div>
+<div class="corazon" style="left:75%;animation-delay:1s">🤎</div>
+
+<section class="hero">
+<img src="papa.jpg" class="foto" alt="Papá">
+<h1>¡Feliz Día del Padre! ❤️</h1>
+<p class="subtitulo">Gracias por ser mi guía, mi apoyo y mi inspiración.</p>
+</section>
+
+<div class="carta">
+<p>Querido papá:</p>
+<p>Aquí puedes escribir una carta larga con todos los recuerdos, agradecimientos y momentos especiales que quieras compartir.</p>
+<p>Gracias por cada esfuerzo, por cada consejo y por todo el amor que has brindado a nuestra familia.</p>
+<p>Tu ejemplo me inspira todos los días y me enseña a ser mejor persona.</p>
+<div class="firma">Con cariño ❤️</div>
+</div>
+
+<h2 class="titulo">Lo que más admiro de ti</h2>
+
+<div class="cards">
+<div class="card"><span>🛡️</span><h3>Protector</h3><p>Siempre has cuidado de nuestra familia y nos has dado seguridad en cada paso que damos.</p></div>
+<div class="card"><span>💡</span><h3>Sabio</h3><p>Tus consejos y enseñanzas me ayudan a tomar mejores decisiones cada día.</p></div>
+<div class="card"><span>⚓</span><h3>Fuerte</h3><p>tu siempre tienes las fuerzas para seguir y jamas te rindes y eso es de admirar</p></div>
+<div class="card"><span>❤️</span><h3>Amoroso</h3><p>Auque no digas a veces lo mucho que nos quieres, con tus acciones me doy cuenta que de nos quieres demasiado y eso es demasiado especial</p></div>
+</div>
+
+<div class="frase">
+"Un padre es alguien que te inspira incluso cuando ya puedes caminar solo."
+</div>
+
+<h2 class="titulo">Nuestros Recuerdos 📸</h2>
+
+<div class="galeria">
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+</div>
+
+<button class="boton" onclick="mostrarMensaje()">Abrir mensaje especial 🎁</button>
+
+<div id="secreto">
+<h2>Para ti, papá ❤️</h2>
+<p>Gracias por todo. Te quiero muchísimo y siempre estaré agradecido por todo lo que has hecho por mí.</p>
+</div>
+
+<footer>
+Hecho con mucho cariño 🤎
+</footer>
+
+<button id="subir">⬆️</button>
+
+<script>
+function mostrarMensaje(){
+document.getElementById('secreto').style.display='block';
+}
+document.getElementById('subir').onclick=()=>{
+window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
